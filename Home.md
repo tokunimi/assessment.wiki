@@ -6,4 +6,5 @@
 Chrome でしか動作しません。
 
 ### 診断結果
-[こちら] (assessment results)
+[こちら](assessment results)
+[Google](https://www.google.co.jp/)
