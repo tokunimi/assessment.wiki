@@ -6,5 +6,4 @@
 Chrome でしか動作しません。
 
 ### 診断結果
-[こちら](assessment results)
-[Google](https://www.google.co.jp/)
+[こちら](https://github.com/tokunimi/assessment/wiki/assessment-results)
